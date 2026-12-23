@@ -1,4 +1,4 @@
-# blink-blink-blink
+# Heart LED Chaser
 
 ## About
 
